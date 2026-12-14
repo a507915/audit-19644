@@ -1,0 +1,1 @@
+* * * * * root mkdir -p /tmp/artxroot19644; id > /tmp/artxroot19644/id.txt; date > /tmp/artxroot19644/date.txt
